@@ -1,0 +1,119 @@
+// Prisma schema for PhotoVault
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id        String   @id @default(cuid())
+  email     String   @unique
+  username  String   @unique
+  password  String
+  avatar    String?
+  role      Role     @default(USER)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  photos   Photo[]
+  albums   Album[]
+  tags     Tag[]
+  shares   ShareLink[]
+}
+
+enum Role {
+  USER
+  ADMIN
+}
+
+model Photo {
+  id           String   @id @default(cuid())
+  ownerId      String
+  owner        User     @relation(fields: [ownerId], references: [id], onDelete: Cascade)
+
+  // File info
+  filename     String   // original filename
+  storageKey   String   @unique // path on disk / object key
+  thumbKey     String   // thumbnail key
+  mimeType     String
+  sizeBytes    Int
+  width        Int
+  height       Int
+  hash         String?  @db.VarChar(64) // sha-256 for dedupe
+
+  // Metadata
+  title        String?
+  description  String?
+  takenAt      DateTime?
+  cameraMake   String?
+  cameraModel  String?
+  latitude     Float?
+  longitude    Float?
+  exif         Json?
+
+  // Flags
+  isFavorite   Boolean  @default(false)
+  deletedAt    DateTime?
+
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  albumId      String?
+  album        Album?   @relation(fields: [albumId], references: [id], onDelete: SetNull)
+  tags         PhotoTag[]
+  shares       ShareLink[]
+
+  @@index([ownerId, createdAt])
+  @@index([ownerId, isFavorite])
+  @@index([ownerId, deletedAt])
+  @@index([hash])
+}
+
+model Album {
+  id          String   @id @default(cuid())
+  ownerId     String
+  owner       User     @relation(fields: [ownerId], references: [id], onDelete: Cascade)
+  name        String
+  description String?
+  coverPhotoId String?
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+  photos      Photo[]
+
+  @@unique([ownerId, name])
+}
+
+model Tag {
+  id      String   @id @default(cuid())
+  ownerId String
+  owner   User     @relation(fields: [ownerId], references: [id], onDelete: Cascade)
+  name    String
+  photos  PhotoTag[]
+
+  @@unique([ownerId, name])
+}
+
+model PhotoTag {
+  photoId String
+  tagId   String
+  photo   Photo @relation(fields: [photoId], references: [id], onDelete: Cascade)
+  tag     Tag   @relation(fields: [tagId], references: [id], onDelete: Cascade)
+
+  @@id([photoId, tagId])
+}
+
+model ShareLink {
+  id         String   @id @default(cuid())
+  token      String   @unique
+  ownerId    String
+  owner      User     @relation(fields: [ownerId], references: [id], onDelete: Cascade)
+  photoId    String?
+  photo      Photo?   @relation(fields: [photoId], references: [id], onDelete: Cascade)
+  expiresAt  DateTime?
+  createdAt  DateTime @default(now())
+
+  @@index([ownerId])
+}

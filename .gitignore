@@ -1,0 +1,84 @@
+# ---- Editor / IDE ----
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-project
+*.sublime-workspace
+
+# ---- OS ----
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+$RECYCLE.BIN/
+
+# ---- Node / npm / pnpm / yarn ----
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.npm/
+.pnpm-store/
+.yarn/
+.eslintcache
+
+# ---- Build output ----
+dist/
+build/
+out/
+.next/
+.turbo/
+.cache/
+.parcel-cache/
+*.tsbuildinfo
+
+# ---- Vite ----
+frontend/dist/
+frontend/.vite/
+
+# ---- Backend (TypeScript build) ----
+backend/dist/
+
+# ---- Environment ----
+.env
+.env.local
+.env.*.local
+.env.development
+.env.production
+*.env
+!.env.example
+!.env.prod.example
+
+# ---- Logs ----
+logs/
+*.log
+pids/
+*.pid
+*.seed
+
+# ---- Coverage / tests ----
+coverage/
+.nyc_output/
+*.lcov
+
+# ---- Prisma ----
+backend/prisma/migrations/dev.db*
+backend/prisma/*.db
+backend/prisma/*.db-journal
+
+# ---- App storage / uploads (dev data) ----
+backend/uploads/
+backend/storage/
+storage/
+uploads/
+
+# ---- Docker ----
+*.pid
+docker-compose.override.yml
+
+# ---- Misc ----
+*.bak
+*.tmp
+*.local

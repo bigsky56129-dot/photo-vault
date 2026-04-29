@@ -1,0 +1,11 @@
+FROM node:20-alpine
+WORKDIR /app
+RUN apk add --no-cache libc6-compat openssl bash wget
+COPY package.json package-lock.json* ./
+RUN npm install --no-audit --no-fund && touch node_modules/.installed
+COPY . .
+RUN npx prisma generate
+EXPOSE 4000
+COPY docker-entrypoint.dev.sh /usr/local/bin/entrypoint.sh
+RUN chmod +x /usr/local/bin/entrypoint.sh
+CMD ["/usr/local/bin/entrypoint.sh"]

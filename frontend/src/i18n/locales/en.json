@@ -1,0 +1,115 @@
+{
+  "common": {
+    "appName": "PhotoVault",
+    "loading": "Loading...",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "search": "Search",
+    "yes": "Yes",
+    "no": "No",
+    "page": "Page",
+    "photoCount_one": "{{count}} photo",
+    "photoCount_other": "{{count}} photos",
+    "footer": "PhotoVault © {{year}}"
+  },
+  "nav": {
+    "all": "All",
+    "favorites": "Favorites",
+    "albums": "Albums",
+    "trash": "Trash",
+    "upload": "Upload",
+    "signIn": "Sign in",
+    "signUp": "Sign up",
+    "signOut": "Sign out",
+    "language": "Language"
+  },
+  "auth": {
+    "loginTitle": "Sign in",
+    "registerTitle": "Create an account",
+    "emailOrUsername": "Email or username",
+    "email": "Email",
+    "username": "Username",
+    "password": "Password",
+    "passwordHint": "Password (>= 8 characters)",
+    "submitLogin": "Sign in",
+    "submitRegister": "Create account",
+    "processing": "Processing...",
+    "noAccount": "Don't have an account?",
+    "haveAccount": "Already have an account?",
+    "loginSuccess": "Signed in successfully",
+    "loginFailed": "Sign-in failed",
+    "registerSuccess": "Account created",
+    "registerFailed": "Sign-up failed"
+  },
+  "gallery": {
+    "title": "Photo library",
+    "searchPlaceholder": "Search by title, description, or filename...",
+    "empty": "No photos yet"
+  },
+  "favorites": {
+    "title": "Favorite photos",
+    "empty": "No favorites yet"
+  },
+  "trash": {
+    "title": "Trash",
+    "hint": "Open a photo and press delete again to permanently remove it.",
+    "empty": "Trash is empty"
+  },
+  "albums": {
+    "title": "Albums",
+    "namePlaceholder": "Album name",
+    "descriptionPlaceholder": "Description (optional)",
+    "create": "Create",
+    "created": "Album created",
+    "empty": "No albums yet",
+    "photos": "{{count}} photos",
+    "createdAt": "Created {{date}}",
+    "delete": "Delete",
+    "confirmDelete": "Delete album \"{{name}}\"?",
+    "backAll": "All albums",
+    "albumEmpty": "This album has no photos",
+    "headerEmoji": "📁 Albums"
+  },
+  "upload": {
+    "title": "Upload photos",
+    "dropActive": "Drop files here...",
+    "dropIdle": "Drag & drop images here or click to select",
+    "support": "JPG, PNG, WEBP, GIF, AVIF · up to 25MB each, 30 files per batch",
+    "addToAlbum": "Add to album:",
+    "noAlbum": "— None —",
+    "uploading": "Uploading... {{percent}}%",
+    "uploadButton_one": "Upload {{count}} photo",
+    "uploadButton_other": "Upload {{count}} photos",
+    "clearAll": "Clear all",
+    "uploaded_one": "Uploaded {{count}} photo",
+    "uploaded_other": "Uploaded {{count}} photos",
+    "uploadFailed": "Upload failed"
+  },
+  "photo": {
+    "size": "Dimensions",
+    "fileSize": "File size",
+    "format": "Format",
+    "camera": "Camera",
+    "takenAt": "Taken at",
+    "uploadedAt": "Uploaded",
+    "favorite": "Favorite",
+    "unfavorite": "Unfavorite",
+    "download": "Download",
+    "share": "Share",
+    "delete": "Delete",
+    "movedToTrash": "Moved to trash",
+    "shareCopied": "Share link copied (expires in 24 hours)",
+    "shareLink": "Link",
+    "loadError": "Failed to load image"
+  },
+  "share": {
+    "loading": "Loading...",
+    "invalid": "This link is invalid or has expired.",
+    "dimensions": "Dimensions: {{w}}×{{h}} · Uploaded: {{date}}",
+    "download": "Download"
+  }
+}

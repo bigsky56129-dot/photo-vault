@@ -1,0 +1,112 @@
+{
+  "common": {
+    "appName": "PhotoVault",
+    "loading": "Đang tải...",
+    "save": "Lưu",
+    "cancel": "Hủy",
+    "delete": "Xóa",
+    "back": "Quay lại",
+    "next": "Sau",
+    "previous": "Trước",
+    "search": "Tìm",
+    "yes": "Có",
+    "no": "Không",
+    "page": "Trang",
+    "photoCount_other": "{{count}} ảnh",
+    "footer": "PhotoVault © {{year}}"
+  },
+  "nav": {
+    "all": "Tất cả",
+    "favorites": "Yêu thích",
+    "albums": "Album",
+    "trash": "Thùng rác",
+    "upload": "Upload",
+    "signIn": "Đăng nhập",
+    "signUp": "Đăng ký",
+    "signOut": "Đăng xuất",
+    "language": "Ngôn ngữ"
+  },
+  "auth": {
+    "loginTitle": "Đăng nhập",
+    "registerTitle": "Tạo tài khoản",
+    "emailOrUsername": "Email hoặc tên đăng nhập",
+    "email": "Email",
+    "username": "Tên đăng nhập",
+    "password": "Mật khẩu",
+    "passwordHint": "Mật khẩu (>= 8 ký tự)",
+    "submitLogin": "Đăng nhập",
+    "submitRegister": "Tạo tài khoản",
+    "processing": "Đang xử lý...",
+    "noAccount": "Chưa có tài khoản?",
+    "haveAccount": "Đã có tài khoản?",
+    "loginSuccess": "Đăng nhập thành công",
+    "loginFailed": "Đăng nhập thất bại",
+    "registerSuccess": "Tạo tài khoản thành công",
+    "registerFailed": "Đăng ký thất bại"
+  },
+  "gallery": {
+    "title": "Thư viện ảnh",
+    "searchPlaceholder": "Tìm theo tiêu đề, mô tả, tên file...",
+    "empty": "Chưa có ảnh nào"
+  },
+  "favorites": {
+    "title": "Ảnh yêu thích",
+    "empty": "Chưa có ảnh nào được yêu thích"
+  },
+  "trash": {
+    "title": "Thùng rác",
+    "hint": "Mở ảnh và bấm xóa lần nữa để xóa vĩnh viễn.",
+    "empty": "Thùng rác trống"
+  },
+  "albums": {
+    "title": "Albums",
+    "namePlaceholder": "Tên album",
+    "descriptionPlaceholder": "Mô tả (tuỳ chọn)",
+    "create": "Tạo",
+    "created": "Đã tạo album",
+    "empty": "Chưa có album",
+    "photos": "{{count}} ảnh",
+    "createdAt": "Tạo {{date}}",
+    "delete": "Xóa",
+    "confirmDelete": "Xóa album \"{{name}}\"?",
+    "backAll": "Tất cả albums",
+    "albumEmpty": "Album này chưa có ảnh",
+    "headerEmoji": "📁 Albums"
+  },
+  "upload": {
+    "title": "Upload ảnh",
+    "dropActive": "Thả ảnh vào đây...",
+    "dropIdle": "Kéo & thả ảnh vào đây hoặc bấm để chọn",
+    "support": "JPG, PNG, WEBP, GIF, AVIF · tối đa 25MB/ảnh, 30 ảnh/lần",
+    "addToAlbum": "Thêm vào album:",
+    "noAlbum": "— Không —",
+    "uploading": "Đang upload... {{percent}}%",
+    "uploadButton_other": "Upload {{count}} ảnh",
+    "clearAll": "Xóa hết",
+    "uploaded_other": "Đã upload {{count}} ảnh",
+    "uploadFailed": "Upload thất bại"
+  },
+  "photo": {
+    "size": "Kích thước",
+    "fileSize": "Dung lượng",
+    "format": "Định dạng",
+    "camera": "Máy ảnh",
+    "takenAt": "Chụp lúc",
+    "uploadedAt": "Upload",
+    "favorite": "Yêu thích",
+    "unfavorite": "Bỏ thích",
+    "download": "Tải về",
+    "share": "Chia sẻ",
+    "delete": "Xóa",
+    "movedToTrash": "Đã chuyển vào thùng rác",
+    "shareCopied": "Đã copy link chia sẻ (hết hạn sau 24h)",
+    "shareLink": "Link",
+    "loadError": "Lỗi tải ảnh"
+  },
+  "share": {
+    "loading": "Đang tải...",
+    "invalid": "Link không hợp lệ hoặc đã hết hạn.",
+    "dimensions": "Kích thước: {{w}}×{{h}} · Upload: {{date}}",
+    "download": "Tải về"
+  }
+}
